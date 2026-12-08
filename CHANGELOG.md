@@ -2,14 +2,15 @@
 
 Every change that someone using or building a tree would notice goes here, under its version, when it is
 made. `./publish.sh` takes a version's section from this file as the notes of the public release, and refuses
-to publish a version that has no section.
+to publish a version that has no section. This file is public: write it for someone using a tree, without
+notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
 ## 1.2.6
 2026-12-08
 
-- **The More tab is now called Config** (owner).
+- **The More tab is now called Config.**
 - **Clock (time zone) and Reset to defaults moved to the Config tab (was More).** The hidden Settings page keeps only what
   the maker sets per tree: Names and LED layout.
 
@@ -35,7 +36,7 @@ Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDW
   starts, never while a song plays). When there is a newer version, the main page shows "Version x is
   available. Tap to update." and Settings shows the "Update to version x" button. Installing is still a
   button someone presses.
-- The Firmware update card no longer repeats the version; it is in About, right below (owner).
+- The Firmware update card no longer repeats the version; it is in About, right below.
 - After an update the page reloads itself, so it shows the new version's page without a manual reload, with
   "Done. The tree now runs version x."
 - The tree tells the browser not to keep an old copy of its page (a precaution; a stale page after a reload
@@ -44,7 +45,7 @@ Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDW
 ## 1.2.2
 2026-12-08
 
-- Firmware update card says less (owner: too much text): "This tree runs version x", one button at a time
+- The Firmware update card says less: "This tree runs version x", one button at a time
   ("Check for updates", or "Update to version x" once one is found), "Version x is available." / "Up to date.".
   The warnings (goes dark, do not unplug) are in the confirmation prompt.
 - Wording: after the restart the page says "Verifying the update…" instead of "Checking that it keeps
