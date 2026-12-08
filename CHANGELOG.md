@@ -1,0 +1,113 @@
+# Christmas tree firmware: what changed in each version
+
+Every change that someone using or building a tree would notice goes here, under its version, when it is
+made. `./publish.sh` takes a version's section from this file as the notes of the public release, and refuses
+to publish a version that has no section.
+
+Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
+
+## 1.2.6
+2026-12-08
+
+- **The More tab is now called Config** (owner).
+- **Clock (time zone) and Reset to defaults moved to the Config tab (was More).** The hidden Settings page keeps only what
+  the maker sets per tree: Names and LED layout.
+
+## 1.2.5
+2026-12-08
+
+- **Firmware update and About moved to the More tab.** It was on the hidden Settings page, which a phone's home-screen
+  app cannot reach (no address bar). The "Version x is available" box on the main page opens it there. "Up to
+  date" now names the version.
+- About shows the tree's free working memory and the lowest it has been since the tree started (to find out
+  whether many open pages or an update check bring it close to running out).
+
+## 1.2.4
+2026-12-08
+
+- No change for users. Published to test the update from an iPhone, the daily check's notice on the main
+  page and the page reloading itself after an update.
+
+## 1.2.3
+2026-12-08
+
+- **Daily check.** The tree asks the update server once a day by itself (first time two minutes after it
+  starts, never while a song plays). When there is a newer version, the main page shows "Version x is
+  available. Tap to update." and Settings shows the "Update to version x" button. Installing is still a
+  button someone presses.
+- The Firmware update card no longer repeats the version; it is in About, right below (owner).
+- After an update the page reloads itself, so it shows the new version's page without a manual reload, with
+  "Done. The tree now runs version x."
+- The tree tells the browser not to keep an old copy of its page (a precaution; a stale page after a reload
+  was not observed).
+
+## 1.2.2
+2026-12-08
+
+- Firmware update card says less (owner: too much text): "This tree runs version x", one button at a time
+  ("Check for updates", or "Update to version x" once one is found), "Version x is available." / "Up to date.".
+  The warnings (goes dark, do not unplug) are in the confirmation prompt.
+- Wording: after the restart the page says "Verifying the update…" instead of "Checking that it keeps
+  running (30 seconds)…".
+
+## 1.2.1
+2026-12-08
+
+- No change for users. Published to test "Check for updates" and the update from the internet on the first
+  tree, from 1.2.0.
+
+## 1.2.0
+2026-12-08
+
+- **Check for updates.** Settings, "Firmware update" has a "Check for updates" button. The tree asks the
+  update server for the newest version; if it is higher than its own, an "Update to version x" button appears.
+  The tree needs home Wi-Fi with internet for this.
+- **Update from the internet.** "Update to version x" has the tree download the new version itself, check it
+  (size, file type, SHA-256) and install it. No file to find or pick.
+- **Install from a file** is still there, folded away, for a tree that cannot reach the internet.
+- **Progress you can trust.** The percentage shown during an update now comes from the tree (what it has
+  actually written), with a spinner. Before, it jumped to 100% at once.
+- **"Done" means done.** The page says "Done" only after the new version has run for 30 seconds and the tree
+  has kept it. Before, it could report the old version although the update had worked.
+- For builders: `./publish.sh` publishes a version to the public repository `NabilHas/xmas-tree-firmware`;
+  the build no longer puts the computer's home folder path into the firmware.
+
+## 1.1.0
+2026-12-08
+
+- **Firmware update over Wi-Fi.** Settings, "Firmware update": pick a `firmware.bin` and the tree installs it
+  and restarts. Settings, songs and Wi-Fi are kept.
+- **Roll-back.** A new version has to run for 30 seconds before the tree keeps it. If it crashes or restarts
+  before that, the tree goes back to the version it had.
+- **"Updating to version x"** on the page and on the tree's display while an update runs. A file that is not
+  this firmware is refused before anything is sent.
+- **One USB flash needed to get here.** The flash layout changed to two program slots (2,031,616 bytes
+  each). A tree on the original firmware or on 1.0.x is flashed once over USB with three files
+  (`FLASHING.md`); after that, updates go over Wi-Fi.
+- About shows when the firmware was built.
+- For builders: `flash.sh` writes all three files, requires all three to verify, and tries a write without a
+  reset when the chip stops answering; `FLASHING.md` describes the BOOT-button recovery.
+
+## 1.0.1
+2026-12-08
+
+- **Setup network protected.** The tree's own "XmasTree" network now needs a code (WPA2). The code is made
+  once per tree, kept across power cuts, and shown on the tree's display while the tree is not on home Wi-Fi.
+  Before, the network was open and the home Wi-Fi password crossed it unprotected.
+- **Guided light check** (Settings, "Check the lights"): steps through the last LED of the base, the tree and
+  the star so the LED layout can be set by looking at the tree.
+- Star default is 10 LEDs. Counts differ from tree to tree; the light check sets them.
+- **User manual as a page** on the tree (More, "User manual") with a way back; the PDF trapped iPhones.
+- **Reset to defaults** keeps the LED layout, the names and the time zone.
+- The main page appears complete instead of one part first.
+- "While music plays" effect rows are folded into one line each.
+- If the tree joins a network but cannot save the details to the card, it says so instead of "Joined".
+- Smaller firmware: the manual PDF and the AAC, FLAC, Opus and Vorbis decoders were taken out (the tree plays
+  MP3 only). 2,415,008 bytes became 1,783,904.
+
+## 1.0.0
+2026-12-07
+
+- First version of the rebuilt firmware, replacing the one the tree came with. Same features: themes for
+  base, tree and star, music from the SD card, touch pads, display, motion wake, a web page served by the
+  tree. New: the page itself, Music Sync, the song file manager, Wi-Fi setup from the page.
