@@ -15,6 +15,11 @@ here.
 | Use the tree | [manual.pdf](manual.pdf). The same manual is on the tree: **Config** tab, **Open the manual** |
 | See what changed in each version | [CHANGELOG.md](CHANGELOG.md), or the notes of each [release](../../releases) |
 
+## The flashing tool
+
+Espressif's `esptool.exe` for Windows (version 5.7.0, unchanged, GPL):
+https://github.com/NabilHas/xmas-tree-firmware/releases/download/tools/esptool.exe
+
 ## The files of the newest version
 
 Always at the same addresses:
@@ -22,6 +27,8 @@ Always at the same addresses:
 - https://github.com/NabilHas/xmas-tree-firmware/releases/latest/download/firmware.bin
 - https://github.com/NabilHas/xmas-tree-firmware/releases/latest/download/partitions.bin
 - https://github.com/NabilHas/xmas-tree-firmware/releases/latest/download/boot_app0.bin
+- https://github.com/NabilHas/xmas-tree-firmware/releases/latest/download/full-install.bin (the whole flash in
+  one file, for a chip that was never programmed)
 - https://github.com/NabilHas/xmas-tree-firmware/releases/latest/download/latest.json (version, size and
   SHA-256 of `firmware.bin`; this is what a tree reads when it checks for updates)
 
