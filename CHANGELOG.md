@@ -7,6 +7,18 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.8
+2026-12-09
+
+- The Wi-Fi name and password are now kept in the tree's chip instead of in two text files on the SD card,
+  where anyone who pulled the card could read the password. Nothing to do: at the first start with this
+  version the tree copies them from the card into the chip, checks the copy, and half a minute later writes
+  over and empties the two files on the card.
+- The tree now remembers its network without an SD card in it.
+- A card prepared with a network in `/Customer/SSID.txt` and `/Customer/PWD.txt` still works as a way to
+  give a tree its Wi-Fi: the tree takes it over at start-up in the same way.
+- Going back to a version before 1.2.8, or to the original firmware, means setting the Wi-Fi up again.
+
 ## 1.2.7
 2026-12-09
 
