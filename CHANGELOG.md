@@ -7,6 +7,14 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.7
+2026-12-09
+
+- The display no longer shows the tree's Wi-Fi address after the greeting and the time. The address is still
+  the last item of the touch menu ("WiFi address") and on the page under Config, About.
+- New download for makers: `full-install.bin`, the whole flash in one file, for a chip that was never
+  programmed. Tested on one tree.
+
 ## 1.2.6
 2026-12-08
 
