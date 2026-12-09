@@ -7,6 +7,12 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.9
+2026-12-09
+
+- After the Wi-Fi name and password have moved into the chip, the two files on the SD card are now deleted,
+  not left behind empty.
+
 ## 1.2.8
 2026-12-09
 
