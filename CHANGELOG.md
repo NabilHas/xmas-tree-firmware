@@ -7,6 +7,12 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.14
+2026-12-09
+
+- Technical info: the Release notes link opens the full list of changes, all versions, newest first.
+- Technical info: the extra memory row is labelled "PSRAM". SD card use below 1% shows "under 1%", not "0%".
+
 ## 1.2.13
 2026-12-09
 
