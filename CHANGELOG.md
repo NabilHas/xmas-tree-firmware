@@ -7,6 +7,16 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.10
+2026-12-09
+
+- Firmware is now signed. From this version on, a tree installs a new firmware over Wi-Fi (from the internet
+  or with "Install from a file") only if it carries the maker's signature. A file from anyone else is
+  refused and the tree keeps running what it has.
+- Because of that, a tree on 1.2.10 or later no longer accepts versions before 1.2.10 over Wi-Fi. Going back
+  to one of those, or to the original firmware, is done over USB.
+- Flashing over USB works as before.
+
 ## 1.2.9
 2026-12-09
 
