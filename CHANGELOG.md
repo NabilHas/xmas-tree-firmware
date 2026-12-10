@@ -7,6 +7,13 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.13
+2026-12-09
+
+- Config tab: a new folded **Technical info** section replaces About. It shows software, Wi-Fi, hardware
+  and memory details in one place, with a link to the release notes. The Wi-Fi card keeps its status line
+  and button; its signal, access point and address rows moved into the new section.
+
 ## 1.2.12
 2026-12-09
 
