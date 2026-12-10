@@ -7,6 +7,23 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.11
+2026-12-09
+
+- The firmware is about 106,000 bytes smaller, which leaves more room for later versions. The web page and
+  the manual are stored compressed (they also load faster), and the built-in library's error messages on USB
+  are left out.
+- Fixed: an update from the internet could be refused as "not a firmware for this tree" if the first piece of
+  the download arrived very short.
+- Volume: the ten levels are now evenly spaced in loudness. Before, level 5 was barely audible and almost
+  all of the range sat in levels 7 to 10. Level 10 is as loud as it was; the lower levels are louder.
+- Music Sync with no music playing now shows the theme that was selected before it, instead of a dark tree
+  with a blinking star. When a song starts it follows the music; when the song ends the earlier theme is back.
+  On the page Music Sync is now a switch next to the themes: tap it to turn it on or off, and pick any theme
+  while it is on. Both are marked. The Star, Tree and Base cards show the theme's colours and effects, with
+  "While music plays: Spectrum".
+- While an update runs, the page asks the tree for its status once a second instead of twice.
+
 ## 1.2.10
 2026-12-09
 
