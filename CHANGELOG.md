@@ -7,6 +7,17 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.15
+2026-12-10
+
+New look for the page. Every setting is still there.
+
+- Lights: Star, Tree and Base are folded to one row each. The row shows the colour, the effect and the effect
+  while music plays; tapping it opens the zone's settings.
+- Lights: Music Sync is an on/off switch under the themes instead of a chip among them.
+- Lights: Brightness and Theme have their own cards. Effect choices are drawn as pills.
+- All tabs: softer cards with gold headings, and a green glow behind the top of the page.
+
 ## 1.2.14
 2026-12-09
 
