@@ -7,6 +7,15 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.16
+2026-12-10
+
+- SD card: the tree looks for a card every 3 seconds while it has none, so a card put in while the tree is on
+  is taken into use without a restart.
+- SD card: the tree notices within about 6 seconds when the card is pulled out or stops answering. The song
+  stops and the song list is emptied; lights, themes, the page and updates carry on.
+- Music tab: says "No SD card" when there is none.
+
 ## 1.2.15
 2026-12-10
 
