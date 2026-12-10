@@ -7,6 +7,15 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.17
+2026-12-10
+
+- Updates: a newly installed version is kept only once the tree is back on the network it was updated over
+  and its own page answers. If that has not happened 3 minutes after the restart, the tree goes back to the
+  version it had by itself. Before, running for 30 seconds was enough.
+- Config, Firmware update: "Go back to version x" restarts the tree into the version it ran before the last
+  update. Shown only when that version is still whole in the tree and is 1.2.12 or newer.
+
 ## 1.2.16
 2026-12-10
 
