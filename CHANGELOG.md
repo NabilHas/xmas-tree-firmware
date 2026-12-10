@@ -7,6 +7,20 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.12
+2026-12-09
+
+Security review. No change to how the tree is used.
+
+- The tree now only answers requests addressed to itself (its address or `xmastree.local`), and takes
+  commands from its own page only. Before, a web page on another site, open in a browser on the same Wi-Fi,
+  could have controlled the tree.
+- A stray control character in a greeting, a Wi-Fi name or an MP3's title could make the page stop loading.
+  Such characters are now left out.
+- Versions before 1.2.12 are no longer accepted over Wi-Fi. Going back that far is done over USB.
+- An update is refused during the 30 seconds in which a just-installed version proves itself.
+- At most 300 songs per album are listed.
+
 ## 1.2.11
 2026-12-09
 
