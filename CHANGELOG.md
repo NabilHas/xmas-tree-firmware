@@ -7,6 +7,27 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.19
+2026-12-10
+
+- Blink on the tree: each LED now blinks on its own timing, so about a third of the tree is dark at any moment
+  and the tree never goes fully off. Before, the whole tree went on and off together. The star and the base
+  still blink as a whole.
+- Main page: today's date and the time show under the names, once the tree knows the time.
+- The tree's own display says "No SD card" for 3 seconds after the time when there is no card.
+- Updates: pressing Check, Update, Go back or installing a file while the tree is busy with its own update
+  check now waits for it to finish. Before, the page showed "busy".
+- Shuffle: the first song after the tree starts can be any song. Before, it was never the first one of the album.
+- The LED strip is sent only as many LEDs as the layout has, not always 140.
+- The tree picture is drawn on the main page only, not on the Wi-Fi, songs and light check pages.
+- The picture shows Blink on the tree the way the tree does it.
+- Settings: the two name lines are labelled "Greeting" and "Name" (they were "Heading" and "Family name").
+- Config, Motion sensor: new option "Play a song on motion", off unless you turn it on. When someone moves and
+  nothing is playing, the tree plays one song. It waits a minute after a song ends or is stopped before
+  motion can start another, and does nothing in the first minute after power-up.
+- Main page: a greeting too wide for the screen scrolls across it on one line, as on the tree's display. Before,
+  it wrapped onto a second line.
+
 ## 1.2.18
 2026-12-10
 
