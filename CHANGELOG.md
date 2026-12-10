@@ -7,6 +7,16 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.20
+2026-12-10
+
+- The greeting can be up to 40 characters, for example "Merry Christmas and Happy New Year" (it was 24). It
+  scrolls across the tree's display, and across the page when it is too wide. Nothing to do on a tree that is
+  updated: its greeting stays as it is. After "Go back" to an older version, that version shows the first 24
+  characters.
+- The page has an icon: a little Christmas tree next to the address in the browser, and on the home screen
+  when the page is saved there.
+
 ## 1.2.19
 2026-12-10
 
