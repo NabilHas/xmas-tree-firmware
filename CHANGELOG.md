@@ -7,6 +7,19 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.18
+2026-12-10
+
+Less of the chip's own working memory in use. Nothing looks different except the last point.
+
+- The song list with its titles and artists is kept in PSRAM, and so is the music analysis buffer.
+- The page gets the song list only when it changes. Before, it came with every status answer, once a second
+  to every open page.
+- The status answers are put together in PSRAM.
+- Music tab: with no SD card the player says "No SD card" where it said "Pick a song below or press play".
+- A page left open while the tree gets a new version from somewhere else now loads itself again. Before, it
+  kept running the old page against the new version (a page from before 1.2.18 has to be reloaded by hand once).
+
 ## 1.2.17
 2026-12-10
 
