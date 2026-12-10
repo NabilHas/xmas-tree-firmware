@@ -7,6 +7,23 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.21
+2026-12-10
+
+- A tree that remembers a Wi-Fi network it cannot reach (taken to another place, or the router is off) starts
+  its own network, XmasTree, as before. A phone that joined XmasTree could be left without an address, so the
+  page never opened. Fixed: the tree no longer searches for the remembered network all the time. It looks
+  every 20 seconds in the first three minutes after start-up, then once a minute. While a device is
+  connected to XmasTree it looks only every five minutes.
+
+- A tree that was on the home Wi-Fi and loses it for five minutes (router replaced, Wi-Fi password changed)
+  now starts XmasTree, so it can be given the new network. It keeps looking for the old one once a minute
+  and drops XmasTree when it is back. Before, it stayed on no network until it was switched off and on.
+
+- Config, Motion sensor: new option "Change theme on motion", off unless you turn it on. Each new motion puts
+  on the next theme (Custom too, if you have one), at most every 30 seconds. It does nothing with Music Sync
+  selected or while a song plays. It can only be on while "Play a song on motion" is off.
+
 ## 1.2.20
 2026-12-10
 
