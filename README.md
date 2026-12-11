@@ -3,7 +3,7 @@
 Firmware files for the 3D-printed Christmas tree (ESP32-S3, 4 MB flash): lights on base, tree and star,
 music from an SD card, touch pads, a small display, and a web page served by the tree.
 
-This repository holds the built files and the documents. Trees fetch their updates from the newest release
+This repository holds the built files. Trees fetch their updates from the newest release
 here.
 
 ## Where to start
@@ -12,8 +12,8 @@ here.
 |---|---|
 | Put the firmware on a tree for the first time (one flash over USB) | Ask the maker for the install guide |
 | Update a tree that already has it | Nothing to download: on the tree's page, **Config** tab, **Firmware update**, **Check for updates** |
-| Use the tree | [manual.pdf](manual.pdf). The same manual is on the tree: **Config** tab, **Open the manual** |
-| See what changed in each version | [CHANGELOG.md](CHANGELOG.md), or the notes of each [release](../../releases) |
+| Use the tree | [User manual (PDF)](https://one-more-led.github.io/xmas-tree/manual.pdf). On the tree: **Config** tab, **User manual** |
+| See what changed in each version | [Release notes](https://one-more-led.github.io/xmas-tree/CHANGELOG.html), or the notes of each [release](../../releases) |
 
 ## The flashing tool
 
